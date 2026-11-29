@@ -1,0 +1,22 @@
+name: SankaraIDExample
+options:
+  bundleIdPrefix: africa.sankara.id
+  deploymentTarget:
+    iOS: "14.3"
+packages:
+  SankaraID:
+    path: ../..
+targets:
+  SankaraIDExample:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: SankaraID
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Sankara ID Exemple
+        UILaunchScreen: {}
+        NSCameraUsageDescription: La caméra sert à photographier votre pièce d'identité et à vérifier votre visage.
+        NSPhotoLibraryUsageDescription: Vous pouvez importer une photo de vos documents.

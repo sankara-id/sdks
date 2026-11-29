@@ -11,3 +11,5 @@ ios/.build/
 ios/.swiftpm/
 .build/
 .swiftpm/
+android/example/build/
+ios/Example/*.xcodeproj/

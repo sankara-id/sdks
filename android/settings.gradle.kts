@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "sankara-id-android"
 include(":sankara-id")
+include(":example")
