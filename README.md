@@ -9,6 +9,7 @@ Ces SDK ouvrent le parcours de vérification Sankara ID dans une application mob
 | Android | `android/` | `africa.sankara.id:sankara-id` |
 | Flutter | `flutter/` | `sankara_id` |
 | iOS | `ios/` (`Package.swift` à la racine) | Swift Package `SankaraID`, CocoaPods `SankaraID` |
+| React Native | `react-native/` | `@sankara-id/react-native` |
 
 ## Installation
 
@@ -38,9 +39,15 @@ flutter pub add sankara_id --git-url=https://github.com/sankara-id/sdks.git --gi
 pod 'SankaraID', :git => 'https://github.com/sankara-id/sdks.git', :branch => 'stable'
 ```
 
+**React Native** :
+
+```bash
+npm install react-native-webview https://github.com/sankara-id/sdks/releases/latest/download/sankara-id-react-native.tgz
+```
+
 ## Publier une version
 
-1. Mettez à jour la version dans `flutter/pubspec.yaml`, `SankaraID.podspec`, `android/sankara-id/build.gradle.kts`, `flutter/lib/src/session.dart` et `ios/Sources/SankaraID/SankaraSession.swift`.
+1. Mettez à jour la version dans `flutter/pubspec.yaml`, `SankaraID.podspec`, `android/sankara-id/build.gradle.kts`, `flutter/lib/src/session.dart`, `ios/Sources/SankaraID/SankaraSession.swift`, `react-native/package.json` et `react-native/src/session.ts`.
 2. Publiez une release GitHub avec le tag de la version, par exemple `1.1.0`, sans préfixe.
 3. Le workflow `Stable` déplace la branche `stable` sur cette release : toutes les intégrations la reçoivent à leur prochaine mise à jour.
 

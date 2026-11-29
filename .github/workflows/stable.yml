@@ -18,3 +18,22 @@ jobs:
           fetch-depth: 0
       - name: Point stable to the published release
         run: git push --force origin "HEAD:refs/heads/stable"
+
+  react-native-package:
+    if: ${{ !github.event.release.prerelease }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Attach the React Native package to the release
+        working-directory: react-native
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          npm pack
+          mv sankara-id-react-native-*.tgz sankara-id-react-native.tgz
+          gh release upload "${{ github.event.release.tag_name }}" sankara-id-react-native.tgz --clobber

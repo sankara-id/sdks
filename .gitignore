@@ -13,3 +13,9 @@ ios/.swiftpm/
 .swiftpm/
 android/example/build/
 ios/Example/*.xcodeproj/
+react-native/node_modules/
+react-native/package-lock.json
+react-native/example/node_modules/
+react-native/example/package-lock.json
+react-native/example/.expo/
+react-native/example/dist/
