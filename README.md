@@ -10,6 +10,7 @@ Ces SDK ouvrent le parcours de vérification Sankara ID dans une application mob
 | Flutter | `flutter/` | `sankara_id` |
 | iOS | `ios/` (`Package.swift` à la racine) | Swift Package `SankaraID`, CocoaPods `SankaraID` |
 | React Native | `react-native/` | `@sankara-id/react-native` |
+| Web | `web/` | `@sankara-id/web` |
 
 ## Installation
 
@@ -45,9 +46,15 @@ pod 'SankaraID', :git => 'https://github.com/sankara-id/sdks.git', :branch => 's
 npm install react-native-webview https://github.com/sankara-id/sdks/releases/latest/download/sankara-id-react-native.tgz
 ```
 
+**Web** :
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/sankara-id/sdks@stable/web/dist/sankara-id.js"></script>
+```
+
 ## Publier une version
 
-1. Mettez à jour la version dans `flutter/pubspec.yaml`, `SankaraID.podspec`, `android/sankara-id/build.gradle.kts`, `flutter/lib/src/session.dart`, `ios/Sources/SankaraID/SankaraSession.swift`, `react-native/package.json` et `react-native/src/session.ts`.
+1. Mettez à jour la version dans `flutter/pubspec.yaml`, `SankaraID.podspec`, `android/sankara-id/build.gradle.kts`, `flutter/lib/src/session.dart`, `ios/Sources/SankaraID/SankaraSession.swift`, `react-native/package.json`, `react-native/src/session.ts`, `web/package.json` et `web/src/session.ts`, puis lancez `npm run build` dans `web/`.
 2. Publiez une release GitHub avec le tag de la version, par exemple `1.1.0`, sans préfixe.
 3. Le workflow `Stable` déplace la branche `stable` sur cette release : toutes les intégrations la reçoivent à leur prochaine mise à jour.
 
