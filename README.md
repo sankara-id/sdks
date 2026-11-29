@@ -10,6 +10,40 @@ Ces SDK ouvrent le parcours de vérification Sankara ID dans une application mob
 | Flutter | `flutter/` | `sankara_id` |
 | iOS | `ios/` (`Package.swift` à la racine) | Swift Package `SankaraID`, CocoaPods `SankaraID` |
 
+## Installation
+
+Les commandes installent toujours la dernière version stable : la branche `stable` suit automatiquement la dernière release publiée.
+
+**Android**, avec JitPack. Dans `settings.gradle.kts`, ajoutez `maven("https://jitpack.io")` aux dépôts, puis dans le module :
+
+```kotlin
+implementation("com.github.sankara-id:sdks:stable-SNAPSHOT")
+```
+
+**Flutter** :
+
+```bash
+flutter pub add sankara_id --git-url=https://github.com/sankara-id/sdks.git --git-path=flutter --git-ref=stable
+```
+
+**iOS**, Swift Package Manager : `https://github.com/sankara-id/sdks`, règle de dépendance **Branch** `stable`, ou dans `Package.swift` :
+
+```swift
+.package(url: "https://github.com/sankara-id/sdks", branch: "stable")
+```
+
+**iOS**, CocoaPods :
+
+```ruby
+pod 'SankaraID', :git => 'https://github.com/sankara-id/sdks.git', :branch => 'stable'
+```
+
+## Publier une version
+
+1. Mettez à jour la version dans `flutter/pubspec.yaml`, `SankaraID.podspec`, `android/sankara-id/build.gradle.kts`, `flutter/lib/src/session.dart` et `ios/Sources/SankaraID/SankaraSession.swift`.
+2. Publiez une release GitHub avec le tag de la version, par exemple `1.1.0`, sans préfixe.
+3. Le workflow `Stable` déplace la branche `stable` sur cette release : toutes les intégrations la reçoivent à leur prochaine mise à jour.
+
 ## Principe
 
 1. Votre serveur crée la session avec votre clé d'API et transmet `uid` et `session_token` à l'application. La clé d'API ne doit jamais se trouver dans l'application.
