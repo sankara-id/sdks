@@ -113,6 +113,14 @@ Le parcours hébergé, ouvert avec `?sdk=<plateforme>`, envoie au SDK des messag
 
 Aucune donnée personnelle ni aucun résultat de contrôle ne passe par ces messages.
 
+## Exemples
+
+Chaque exemple ouvre le parcours à partir d'un `uid` et d'un `session_token` collés à l'écran.
+
+- Android : `cd android && ./gradlew :example:installDebug`
+- Flutter : `cd flutter/example && flutter run`
+- iOS : `cd ios/Example && xcodegen && open SankaraIDExample.xcodeproj`
+
 ## Développement
 
 - Android : `cd android && gradle :sankara-id:testDebugUnitTest :sankara-id:assembleRelease`
