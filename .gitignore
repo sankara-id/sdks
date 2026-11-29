@@ -1,0 +1,13 @@
+android/.gradle/
+android/build/
+android/sankara-id/build/
+android/local.properties
+flutter/.dart_tool/
+flutter/build/
+flutter/pubspec.lock
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+ios/.build/
+ios/.swiftpm/
+.build/
+.swiftpm/
