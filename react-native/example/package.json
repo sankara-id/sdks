@@ -1,0 +1,22 @@
+{
+  "name": "sankara-id-react-native-example",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@sankara-id/react-native": "file:..",
+    "expo": "~52.0.23",
+    "expo-asset": "~11.0.5",
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "react-native-webview": "13.12.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "5.6.3"
+  }
+}

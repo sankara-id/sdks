@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Sankara ID Example",
+    "slug": "sankara-id-example",
+    "version": "1.0.0",
+    "ios": {
+      "bundleIdentifier": "africa.sankara.id.example",
+      "infoPlist": {
+        "NSCameraUsageDescription": "La caméra sert à photographier votre pièce d'identité et à vérifier votre visage.",
+        "NSPhotoLibraryUsageDescription": "Vous pouvez importer une photo de vos documents."
+      }
+    },
+    "android": {
+      "package": "africa.sankara.id.example",
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
