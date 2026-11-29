@@ -12,43 +12,37 @@ Ces SDK ouvrent le parcours de vérification Sankara ID dans une application mob
 
 ## Installation
 
-Remplacez `1.0.0` par la dernière version publiée dans les [releases](https://github.com/sankara-id/sdks/releases).
+Les commandes installent toujours la dernière version stable : la branche `stable` suit automatiquement la dernière release publiée.
 
-**Android**, avec JitPack. Dans `settings.gradle.kts` :
-
-```kotlin
-dependencyResolutionManagement {
-    repositories {
-        google()
-        mavenCentral()
-        maven("https://jitpack.io")
-    }
-}
-```
-
-Puis dans le `build.gradle.kts` du module :
+**Android**, avec JitPack. Dans `settings.gradle.kts`, ajoutez `maven("https://jitpack.io")` aux dépôts, puis dans le module :
 
 ```kotlin
-implementation("com.github.sankara-id:sdks:1.0.0")
+implementation("com.github.sankara-id:sdks:stable-SNAPSHOT")
 ```
 
 **Flutter** :
 
 ```bash
-flutter pub add sankara_id --git-url=https://github.com/sankara-id/sdks.git --git-path=flutter --git-ref=1.0.0
+flutter pub add sankara_id --git-url=https://github.com/sankara-id/sdks.git --git-path=flutter --git-ref=stable
 ```
 
-**iOS**, avec Swift Package Manager : ajoutez `https://github.com/sankara-id/sdks` dans Xcode (File, Add Package Dependencies), ou dans `Package.swift` :
+**iOS**, Swift Package Manager : `https://github.com/sankara-id/sdks`, règle de dépendance **Branch** `stable`, ou dans `Package.swift` :
 
 ```swift
-.package(url: "https://github.com/sankara-id/sdks", from: "1.0.0")
+.package(url: "https://github.com/sankara-id/sdks", branch: "stable")
 ```
 
-**iOS**, avec CocoaPods :
+**iOS**, CocoaPods :
 
 ```ruby
-pod 'SankaraID', :git => 'https://github.com/sankara-id/sdks.git', :tag => '1.0.0'
+pod 'SankaraID', :git => 'https://github.com/sankara-id/sdks.git', :branch => 'stable'
 ```
+
+## Publier une version
+
+1. Mettez à jour la version dans `flutter/pubspec.yaml`, `SankaraID.podspec`, `android/sankara-id/build.gradle.kts`, `flutter/lib/src/session.dart` et `ios/Sources/SankaraID/SankaraSession.swift`.
+2. Publiez une release GitHub avec le tag de la version, par exemple `1.1.0`, sans préfixe.
+3. Le workflow `Stable` déplace la branche `stable` sur cette release : toutes les intégrations la reçoivent à leur prochaine mise à jour.
 
 ## Principe
 
