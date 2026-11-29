@@ -1,0 +1,33 @@
+{
+  "name": "@sankara-id/web",
+  "version": "1.0.0",
+  "description": "Open the Sankara ID verification flow from a website.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/sankara-id.mjs",
+  "module": "dist/sankara-id.mjs",
+  "types": "dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/sankara-id.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sankara-id/sdks.git",
+    "directory": "web"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --minify --format=iife --global-name=SankaraID --target=es2018 --outfile=dist/sankara-id.js && esbuild src/index.ts --bundle --format=esm --target=es2018 --outfile=dist/sankara-id.mjs && tsc",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}

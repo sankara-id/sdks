@@ -19,3 +19,6 @@ react-native/example/node_modules/
 react-native/example/package-lock.json
 react-native/example/.expo/
 react-native/example/dist/
+web/node_modules/
+web/package-lock.json
+web/dist/types/
