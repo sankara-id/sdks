@@ -10,6 +10,46 @@ Ces SDK ouvrent le parcours de vérification Sankara ID dans une application mob
 | Flutter | `flutter/` | `sankara_id` |
 | iOS | `ios/` (`Package.swift` à la racine) | Swift Package `SankaraID`, CocoaPods `SankaraID` |
 
+## Installation
+
+Remplacez `1.0.0` par la dernière version publiée dans les [releases](https://github.com/sankara-id/sdks/releases).
+
+**Android**, avec JitPack. Dans `settings.gradle.kts` :
+
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven("https://jitpack.io")
+    }
+}
+```
+
+Puis dans le `build.gradle.kts` du module :
+
+```kotlin
+implementation("com.github.sankara-id:sdks:1.0.0")
+```
+
+**Flutter** :
+
+```bash
+flutter pub add sankara_id --git-url=https://github.com/sankara-id/sdks.git --git-path=flutter --git-ref=1.0.0
+```
+
+**iOS**, avec Swift Package Manager : ajoutez `https://github.com/sankara-id/sdks` dans Xcode (File, Add Package Dependencies), ou dans `Package.swift` :
+
+```swift
+.package(url: "https://github.com/sankara-id/sdks", from: "1.0.0")
+```
+
+**iOS**, avec CocoaPods :
+
+```ruby
+pod 'SankaraID', :git => 'https://github.com/sankara-id/sdks.git', :tag => '1.0.0'
+```
+
 ## Principe
 
 1. Votre serveur crée la session avec votre clé d'API et transmet `uid` et `session_token` à l'application. La clé d'API ne doit jamais se trouver dans l'application.

@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+install:
+  - cd android && chmod +x gradlew && ./gradlew :sankara-id:publishToMavenLocal -x test
