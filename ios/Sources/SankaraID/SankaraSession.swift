@@ -1,13 +1,13 @@
 import Foundation
 
-public let sankaraSdkVersion = "1.0.0"
+public let sankaraSdkVersion = "1.0.1"
 
 public struct SankaraSession: Equatable {
     public let sessionId: String
     public let token: String
     public let baseURL: URL
 
-    public init(sessionId: String, token: String, baseURL: URL = URL(string: "https://app.sankara.africa")!) {
+    public init(sessionId: String, token: String, baseURL: URL = URL(string: "https://www.sankara.africa")!) {
         self.sessionId = sessionId
         self.token = token
         self.baseURL = baseURL

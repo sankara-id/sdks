@@ -8,7 +8,7 @@ import { isTrusted, sessionUrl, SDK_VERSION } from '../src/session.ts';
 const session = { sessionId: 'abc', token: 't0k' };
 
 test('the session url opens the hosted flow in React Native mode', () => {
-  assert.equal(sessionUrl(session), `https://app.sankara.africa/v/abc?token=t0k&sdk=react-native&v=${SDK_VERSION}`);
+  assert.equal(sessionUrl(session), `https://www.sankara.africa/v/abc?token=t0k&sdk=react-native&v=${SDK_VERSION}`);
 });
 
 test('a custom base url is used without a trailing slash', () => {
@@ -44,8 +44,8 @@ test('foreign or broken messages are ignored', () => {
 });
 
 test('only pages of the hosted flow are trusted', () => {
-  assert.ok(isTrusted('https://app.sankara.africa/v/abc', session));
-  assert.ok(!isTrusted('https://app.sankara.africa.evil.com/v/abc', session));
+  assert.ok(isTrusted('https://www.sankara.africa/v/abc', session));
+  assert.ok(!isTrusted('https://www.sankara.africa.evil.com/v/abc', session));
   assert.ok(!isTrusted('https://example.com', session));
 });
 

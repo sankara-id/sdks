@@ -5,7 +5,7 @@ void main() {
   test('the session url opens the hosted flow in Flutter mode', () {
     const session = SankaraSession(sessionId: 'abc', token: 't0k');
     final url = session.url();
-    expect(url.toString(), 'https://app.sankara.africa/v/abc?token=t0k&sdk=flutter&v=$sdkVersion');
+    expect(url.toString(), 'https://www.sankara.africa/v/abc?token=t0k&sdk=flutter&v=$sdkVersion');
   });
 
   test('a completed message gives a completed result', () {

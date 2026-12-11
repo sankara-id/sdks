@@ -1,6 +1,6 @@
 name: sankara_id
 description: Intégrez le parcours de vérification d'identité Sankara ID dans une application Flutter.
-version: 1.0.0
+version: 1.0.1
 homepage: https://developers.sankara.africa
 repository: https://github.com/sankara-id/sdks
 

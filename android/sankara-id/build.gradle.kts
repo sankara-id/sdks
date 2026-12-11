@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "africa.sankara.id"
-version = "1.0.0"
+version = "1.0.1"
 
 android {
     namespace = "africa.sankara.id"
