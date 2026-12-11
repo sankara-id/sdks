@@ -73,8 +73,8 @@ function resultOf(message) {
 }
 
 // src/session.ts
-var SDK_VERSION = "1.0.0";
-var DEFAULT_BASE_URL = "https://app.sankara.africa";
+var SDK_VERSION = "1.0.1";
+var DEFAULT_BASE_URL = "https://www.sankara.africa";
 function baseUrlOf(session) {
   var _a;
   return ((_a = session.baseUrl) != null ? _a : DEFAULT_BASE_URL).replace(/\/+$/, "");

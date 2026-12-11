@@ -18,7 +18,7 @@ data class SankaraSession(
             .toString()
 
     companion object {
-        const val DEFAULT_BASE_URL = "https://app.sankara.africa"
+        const val DEFAULT_BASE_URL = "https://www.sankara.africa"
         const val PLATFORM = "android"
     }
 }

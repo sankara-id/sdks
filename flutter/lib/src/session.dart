@@ -1,10 +1,10 @@
-const sdkVersion = '1.0.0';
+const sdkVersion = '1.0.1';
 
 class SankaraSession {
   const SankaraSession({
     required this.sessionId,
     required this.token,
-    this.baseUrl = 'https://app.sankara.africa',
+    this.baseUrl = 'https://www.sankara.africa',
   });
 
   final String sessionId;

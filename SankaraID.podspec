@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name = "SankaraID"
-  spec.version = "1.0.0"
+  spec.version = "1.0.1"
   spec.summary = "Parcours de vérification d'identité Sankara ID pour iOS."
   spec.homepage = "https://developers.sankara.africa"
   spec.license = { :type => "Apache-2.0", :file => "LICENSE" }

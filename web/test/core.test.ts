@@ -9,12 +9,12 @@ const session = { sessionId: 'abc', token: 't0k' };
 test('the embedded flow names the site that opens it', () => {
   assert.equal(
     sessionUrl(session, 'https://client.com'),
-    `https://app.sankara.africa/v/abc?token=t0k&sdk=web&v=${SDK_VERSION}&origin=https%3A%2F%2Fclient.com`,
+    `https://www.sankara.africa/v/abc?token=t0k&sdk=web&v=${SDK_VERSION}&origin=https%3A%2F%2Fclient.com`,
   );
 });
 
 test('a redirection opens the hosted flow as is', () => {
-  assert.equal(sessionUrl(session), 'https://app.sankara.africa/v/abc?token=t0k');
+  assert.equal(sessionUrl(session), 'https://www.sankara.africa/v/abc?token=t0k');
 });
 
 test('messages are only expected from the flow origin', () => {

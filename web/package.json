@@ -1,6 +1,6 @@
 {
   "name": "@sankara-id/web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open the Sankara ID verification flow from a website.",
   "license": "MIT",
   "type": "module",

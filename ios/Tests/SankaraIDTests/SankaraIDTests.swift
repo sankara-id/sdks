@@ -6,7 +6,7 @@ final class SankaraIDTests: XCTestCase {
     func testTheSessionURLOpensTheHostedFlowInIOSMode() {
         let session = SankaraSession(sessionId: "abc", token: "t0k")
         XCTAssertEqual(session.url()?.absoluteString,
-                       "https://app.sankara.africa/v/abc?token=t0k&sdk=ios&v=\(sankaraSdkVersion)")
+                       "https://www.sankara.africa/v/abc?token=t0k&sdk=ios&v=\(sankaraSdkVersion)")
     }
 
     func testADictionaryMessageFromWebKitIsRead() {

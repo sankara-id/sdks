@@ -1,5 +1,5 @@
-export const SDK_VERSION = '1.0.0';
-export const DEFAULT_BASE_URL = 'https://app.sankara.africa';
+export const SDK_VERSION = '1.0.1';
+export const DEFAULT_BASE_URL = 'https://www.sankara.africa';
 
 export type SankaraSession = {
   sessionId: string;

@@ -1,6 +1,6 @@
 {
   "name": "@sankara-id/react-native",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open the Sankara ID verification flow in a React Native app.",
   "license": "MIT",
   "main": "src/index.ts",
